@@ -1,0 +1,14 @@
+{
+  "position": 2.5,
+  "label": "Serveur",
+  "collapsible": true,
+  "collapsed": false,
+  "className": "red",
+  "link": {
+    "type": "generated-index",
+    "title": "API - Serveur"
+  },
+  "customProps": {
+    "description": "Cette description peut être utilisée dans le DocCard swizzlé"
+  }
+}
