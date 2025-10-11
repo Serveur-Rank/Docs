@@ -15,12 +15,12 @@ Utile pour les ajouter sur votre site internet.
 
 ## 🔹 Endpoint
 ```http
-GET https://api.serveur-rank.fr/server/infos
+GET https://serveur-rank.fr/api/server/infos/:i
 ```
 
 ## 🔹 Exemple de requête
 ```bash
-curl -X POST "https://api.serveur-rank.fr/server/infos" -H "Content-Type: application/json" -H "x-api-key: VOTRE_CLE_API"'
+curl -X GET "https://serveur-rank.fr/api/server/infos/:i" -H "Content-Type: application/json" -H "x-api-key: VOTRE_CLE_API"'
 ```
 
 ## 🔹 Exemple de réponse

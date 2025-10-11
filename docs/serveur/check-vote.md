@@ -15,7 +15,7 @@ Utile pour débloquer des récompenses ou appliquer des bonus.
 
 ## 🔹 Endpoint
 ```http
-POST https://api.serveur-rank.fr/server/votes
+POST https://serveur-rank.fr/api/server/votes
 ```
 
 ---
@@ -44,7 +44,7 @@ POST https://api.serveur-rank.fr/server/votes
 
 ## 🔹 Exemple de requête
 ```bash
-curl -X POST "https://api.serveur-rank.fr/server/votes" -H "Content-Type: application/json" -H "x-api-key: VOTRE_CLE_API" -d '{
+curl -X POST "https://serveur-rank.fr/api/server/votes" -H "Content-Type: application/json" -H "x-api-key: VOTRE_CLE_API" -d '{
   "username": "Steve",
   "ip": "192.168.1.1"
 }'
